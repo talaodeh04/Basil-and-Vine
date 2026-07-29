@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .text-shimmer {
+        color: theme("colors.gold");
+    }
+
+    .underline-grow {
+        position: relative;
+    }
+
+    .vine-rail {
+        position: fixed;
+        left: 12px;
+        top: 0;
+        width: 56px;
+        height: 100vh;
+        z-index: 10;
+        pointer-events: none;
+    }
+
+    .vine-path {
+        fill: none;
+        stroke: theme("colors.gold");
+        stroke-width: 1.5;
+        opacity: 0.5;
+    }
+
+    .vine-leaf ellipse {
+        fill: theme("colors.gold");
+    }
+
+    .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: marquee 25s linear infinite;
+    }
+
+    @keyframes marquee {
+        from {
+            transform: translateX(0);
+        }
+
+        to {
+            transform: translateX(-50%);
+        }
+    }
+
+    .lightbox-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background: rgba(20, 20, 15, 0.92);
+    }
+
+    .lightbox-overlay.open {
+        display: flex;
+    }
+}

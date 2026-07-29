@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basil & Vine — Nablus</title>
+    <link rel="icon" href="./assets/images/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body class="bg-ivory text-charcoal font-body dark:bg-charcoal dark:text-ivory overflow-x-hidden">
+
+    <div class="vine-rail hidden lg:block">
+        <svg viewBox="0 0 56 1200" preserveAspectRatio="none" class="w-full h-full">
+            <path id="vinePath" class="vine-path"
+                d="M28 0 C 48 60, 8 120, 28 180 S 48 300, 28 360 S 8 480, 28 540 S 48 660, 28 720 S 8 840, 28 900 S 48 1020, 28 1080 S 8 1160, 28 1200" />
+            <g class="vine-leaf" opacity="0.55">
+                <ellipse cx="44" cy="150" rx="8" ry="4" transform="rotate(35 44 150)" />
+                <ellipse cx="12" cy="330" rx="8" ry="4" transform="rotate(-35 12 330)" />
+                <ellipse cx="44" cy="510" rx="8" ry="4" transform="rotate(35 44 510)" />
+                <ellipse cx="12" cy="690" rx="8" ry="4" transform="rotate(-35 12 690)" />
+                <ellipse cx="44" cy="870" rx="8" ry="4" transform="rotate(35 44 870)" />
+                <ellipse cx="12" cy="1050" rx="8" ry="4" transform="rotate(-35 12 1050)" />
+            </g>
+        </svg>
+    </div>
+
+    <header id="siteHeader"
+        class="fixed top-0 left-0 w-full z-50 bg-ivory/90 dark:bg-charcoal/90 backdrop-blur-md border-b border-gold/30 transition-all duration-300">
+        <div id="navInner"
+            class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4 transition-all duration-300">
+            <a href="#home" class="flex items-center gap-3">
+                <img src="./assets/images/logo.png" alt="Basil & Vine crest" class="h-11 w-11 drop-shadow-sm">
+                <span class="font-display text-xl md:text-2xl tracking-wide text-bottle dark:text-gold">Basil &amp;
+                    Vine</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm uppercase tracking-widest">
+                <a href="#home" class="hover:text-gold transition-colors">Home</a>
+                <a href="#menu" class="hover:text-gold transition-colors">Menu</a>
+                <a href="#gallery" class="hover:text-gold transition-colors">Gallery</a>
+                <a href="#about" class="hover:text-gold transition-colors">About</a>
+                <a href="#faq" class="hover:text-gold transition-colors">FAQ</a>
+                <a href="#reserve"
+                    class="border border-gold text-gold px-5 py-2 rounded-full hover:bg-gold hover:text-charcoal transition-colors normal-case tracking-normal">Reserve</a>
+                <button id="dark-toggle"
+                    class="border border-gold text-gold w-9 h-9 rounded-full hover:bg-gold hover:text-charcoal transition-colors flex items-center justify-center">
+                    <i class="ti ti-moon"></i>
+                </button>
+            </nav>
+            <div class="md:hidden flex items-center gap-3">
+                <button id="darkToggleMobile"
+                    class="border border-gold text-gold w-9 h-9 rounded-full flex items-center justify-center">
+                    <i class="ti ti-moon"></i>
+                </button>
+                <button id="menuToggleBtn"
+                    class="border border-gold text-gold w-9 h-9 rounded-full flex items-center justify-center">
+                    <i class="ti ti-menu-2"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="mobileMenu"
+            class="hidden md:hidden flex-col items-center gap-5 bg-ivory dark:bg-charcoal border-t border-gold/30 py-8 text-sm uppercase tracking-widest">
+            <a href="#home" class="hover:text-gold">Home</a>
+            <a href="#menu" class="hover:text-gold">Menu</a>
+            <a href="#gallery" class="hover:text-gold">Gallery</a>
+            <a href="#about" class="hover:text-gold">About</a>
+            <a href="#faq" class="hover:text-gold">FAQ</a>
+            <a href="#reserve" class="border border-gold text-gold px-6 py-2 rounded-full mt-2 normal-case">Reserve a
+                table</a>
+        </nav>
+    </header>
+
+    <section id="home"
+        class="relative min-h-screen flex flex-col items-center justify-center text-center px-6 pt-24 overflow-hidden bg-charcoal">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1974&auto=format&fit=crop" alt=""
+            class="absolute inset-0 w-full h-full object-cover opacity-40 scale-105">
+        <div class="absolute inset-0 bg-gradient-to-b from-charcoal/70 via-bottle/70 to-charcoal"></div>
+        <img src="./assets/images/logo.png" alt=""
+            class="reveal absolute -top-10 right-[-80px] w-[420px] opacity-[0.07] animate-float pointer-events-none select-none">
+        <div class="relative z-10 flex flex-col items-center">
+            <p class="reveal font-display italic text-gold-pale/90 tracking-[0.3em] uppercase text-xs md:text-sm mb-6">
+                Nablus, Palestine &middot; Est. table, always set</p>
+            <h1 class="reveal font-display font-light text-6xl md:text-8xl text-ivory mb-2 leading-none">Basil <span
+                    class="text-shimmer italic">&amp;</span> Vine</h1>
+            <p class="reveal font-display italic underline-grow text-gold text-lg md:text-2xl mb-8 mt-4">where every
+                dish still starts with patience</p>
+            <p class="reveal max-w-xl text-base md:text-lg text-ivory/70 mb-10 leading-relaxed">Slow-cooked Levantine
+                flavors, fresh herbs from our own courtyard, and a long table that has never once been empty.</p>
+            <div class="reveal flex flex-col sm:flex-row gap-4">
+                <a href="#reserve"
+                    class="bg-gold text-charcoal font-body font-semibold px-9 py-3.5 rounded-full hover:bg-ivory transition-colors shadow-lg shadow-gold/20">Reserve
+                    a table</a>
+                <a href="#menu"
+                    class="border border-ivory/40 text-ivory font-body font-semibold px-9 py-3.5 rounded-full hover:border-gold hover:text-gold transition-colors">View
+                    the menu</a>
+            </div>
+        </div>
+        <a href="#menu" class="reveal absolute bottom-8 z-10 text-gold/70 animate-float">
+            <i class="ti ti-chevron-down text-2xl"></i>
+        </a>
+    </section>
+
+    <div class="overflow-hidden bg-bottle text-gold-pale border-y border-gold/30 py-3">
+        <div class="marquee-track whitespace-nowrap text-xs md:text-sm tracking-[0.35em] uppercase">
+            <span class="flex items-center gap-8 pr-8">
+                <span>Fresh Basil</span><span class="text-gold/40">&#10022;</span>
+                <span>Aged Sumac</span><span class="text-gold/40">&#10022;</span>
+                <span>Cold-pressed Olive Oil</span><span class="text-gold/40">&#10022;</span>
+                <span>Orange Blossom</span><span class="text-gold/40">&#10022;</span>
+                <span>Slow-cooked Lamb</span><span class="text-gold/40">&#10022;</span>
+                <span>Wood-fired Bread</span><span class="text-gold/40">&#10022;</span>
+                <span>100% Halal</span><span class="text-gold/40">&#10022;</span>
+            </span>
+            <span class="flex items-center gap-8 pr-8" aria-hidden="true">
+                <span>Fresh Basil</span><span class="text-gold/40">&#10022;</span>
+                <span>Aged Sumac</span><span class="text-gold/40">&#10022;</span>
+                <span>Cold-pressed Olive Oil</span><span class="text-gold/40">&#10022;</span>
+                <span>Orange Blossom</span><span class="text-gold/40">&#10022;</span>
+                <span>Slow-cooked Lamb</span><span class="text-gold/40">&#10022;</span>
+                <span>Wood-fired Bread</span><span class="text-gold/40">&#10022;</span>
+                <span>100% Halal</span><span class="text-gold/40">&#10022;</span>
+            </span>
+        </div>
+    </div>
+
+    <section id="menu" class="max-w-6xl mx-auto px-6 py-28">
+        <p class="reveal text-center font-display italic text-gold tracking-widest text-sm mb-3">The Table</p>
+        <h2 class="reveal font-display text-4xl md:text-5xl text-bottle dark:text-gold text-center mb-3">Our menu</h2>
+        <p class="reveal text-center text-sm text-charcoal/60 dark:text-ivory/60 mb-10">Every dish on this menu is fully
+            halal.</p>
+        <div class="reveal flex flex-wrap justify-center gap-3 mb-14" id="menuFilters">
+            <button data-filter="all"
+                class="filter-btn active-filter px-5 py-2 rounded-full border border-gold bg-gold text-charcoal text-sm font-semibold transition-colors">All</button>
+            <button data-filter="starters"
+                class="filter-btn px-5 py-2 rounded-full border border-gold/40 text-sm font-semibold hover:border-gold transition-colors">Starters</button>
+            <button data-filter="mains"
+                class="filter-btn px-5 py-2 rounded-full border border-gold/40 text-sm font-semibold hover:border-gold transition-colors">Mains</button>
+            <button data-filter="desserts"
+                class="filter-btn px-5 py-2 rounded-full border border-gold/40 text-sm font-semibold hover:border-gold transition-colors">Desserts</button>
+            <button data-filter="drinks"
+                class="filter-btn px-5 py-2 rounded-full border border-gold/40 text-sm font-semibold hover:border-gold transition-colors">Drinks</button>
+        </div>
+        <div id="menuGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div data-category="starters"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://tiffinandteaofficial.com/wp-content/uploads/2025/08/Untitled-1-3.jpg" alt="Fattoush salad"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Fattoush</h3><span class="text-gold font-semibold">28 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Crisp greens, pomegranate molasses, toasted
+                        bread.</p>
+                </div>
+            </div>
+
+            <div data-category="starters"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ec78e9e-595e-415e-a327-90a32497cb39.heic" alt="Hummus with meat"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Hummus bil lahme</h3><span class="text-gold font-semibold">32
+                            ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Creamy hummus topped with spiced sautéed
+                        beef.</p>
+                </div>
+            </div>
+
+            <div data-category="starters"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://maninio.com/wp-content/uploads/2017/11/0001-5.jpg" alt="Moutabal"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Moutabal</h3><span class="text-gold font-semibold">24 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Smoky roasted eggplant, tahini, olive oil.
+                    </p>
+                </div>
+            </div>
+
+            <div data-category="starters"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzhugZ5F74Q2BvgMasHYOQg6_ytSz_Ujk9HdCixLH7dg&s=10" alt="Warak enab"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Warak enab</h3><span class="text-gold font-semibold">30
+                            ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Vine leaves stuffed with rice, tomato, and
+                        herbs.</p>
+                </div>
+            </div>
+
+            <div data-category="mains"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/6089827/pexels-photo-6089827.jpeg" alt="Grilled kofta"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Grilled kofta</h3><span class="text-gold font-semibold">42
+                            ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Char-grilled spiced beef, tahini drizzle,
+                        sumac onions.</p>
+                </div>
+            </div>
+
+            <div data-category="mains"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/17696670/pexels-photo-17696670.jpeg" alt="Maqluba"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Maqluba</h3><span class="text-gold font-semibold">48 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Layered rice, roasted eggplant, slow-cooked
+                        lamb.</p>
+                </div>
+            </div>
+
+            <div data-category="mains"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlvs0i6yKLu0b_-pwZqGxZJ8TOzAPrShjersmcqltJ8Q&s=10"
+                        alt="Molokhia"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Molokhia</h3><span class="text-gold font-semibold">38 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Jute leaf stew, garlic, coriander, served
+                        with rice.</p>
+                </div>
+            </div>
+
+            <div data-category="mains"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://thesaltandsweet.com/wp-content/uploads/2021/04/wp-1617934883779.jpg" alt="Freekeh with chicken"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Freekeh with chicken</h3><span
+                            class="text-gold font-semibold">44 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Smoked green wheat, slow-roasted chicken,
+                        almonds.</p>
+                </div>
+            </div>
+
+            <div data-category="desserts"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://images.pexels.com/photos/6419620/pexels-photo-6419620.jpeg" alt="Knafeh"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Knafeh</h3><span class="text-gold font-semibold">30 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Warm cheese pastry, orange blossom syrup,
+                        pistachio.</p>
+                </div>
+            </div>
+
+            <div data-category="desserts"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://food.fnr.sndimg.com/content/dam/images/food/fullset/2023/11/17/fn_muhallebi-s4x3.jpg.rend.hgtvcom.1280.1280.suffix/1700505499857.webp" alt="Muhallabia"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Muhallabia</h3><span class="text-gold font-semibold">20
+                            ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Rosewater milk pudding, crushed pistachio.
+                    </p>
+                </div>
+            </div>
+
+            <div data-category="desserts"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqp0upc3DTmOhAHRrp7x120FMyRnIVCjfasPRig9mrrw&s=10" alt="Qatayef"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Qatayef</h3><span class="text-gold font-semibold">26 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Folded pancakes, sweet cheese or walnut
+                        filling.</p>
+                </div>
+            </div>
+
+            <div data-category="drinks"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://www.asaucykitchen.com/wp-content/uploads/2018/03/Mint-Cucumber-Lemonade_-2.jpg"
+                        alt="Mint lemonade"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Mint lemonade</h3><span class="text-gold font-semibold">15
+                            ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Fresh-pressed lemon, mint, a touch of rose
+                        water.</p>
+                </div>
+            </div>
+
+            <div data-category="drinks"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://littleferrarokitchen.com/wp-content/uploads/2021/04/Jallab-Updated-2.jpg" alt="Jallab"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Jallab</h3><span class="text-gold font-semibold">18 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Date and rose syrup, crushed ice, pine nuts.
+                    </p>
+                </div>
+            </div>
+
+            <div data-category="drinks"
+                class="menu-card reveal group relative border border-gold/30 rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-gold/10 hover:-translate-y-1.5 transition-all duration-500">
+                <div class="relative h-56 overflow-hidden">
+                    <img src="https://i.pinimg.com/736x/0b/2b/2f/0b2b2f6bafe557a7e5e47d14524b9d3a.jpg" alt="Ayran"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/60 to-transparent"></div>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-display text-xl">Ayran</h3><span class="text-gold font-semibold">12 ₪</span>
+                    </div>
+                    <p class="text-sm text-charcoal/70 dark:text-ivory/70">Chilled salted yogurt drink.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="relative bg-bottle text-ivory py-20 overflow-hidden">
+        <img src="./assets/images/logo.png" alt=""
+            class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] opacity-[0.04] pointer-events-none select-none">
+        <div id="statsGrid"
+            class="reveal relative max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="font-display text-4xl md:text-5xl text-gold mb-2"><span class="counter"
+                        data-target="15">0</span>+</p>
+                <p class="text-sm text-ivory/60 uppercase tracking-widest">Years of recipes</p>
+            </div>
+            <div>
+                <p class="font-display text-4xl md:text-5xl text-gold mb-2"><span class="counter"
+                        data-target="14">0</span></p>
+                <p class="text-sm text-ivory/60 uppercase tracking-widest">Menu dishes</p>
+            </div>
+            <div>
+                <p class="font-display text-4xl md:text-5xl text-gold mb-2"><span class="counter"
+                        data-target="100">0</span>%</p>
+                <p class="text-sm text-ivory/60 uppercase tracking-widest">Halal</p>
+            </div>
+            <div>
+                <p class="font-display text-4xl md:text-5xl text-gold mb-2"><span class="counter"
+                        data-target="1">0</span></p>
+                <p class="text-sm text-ivory/60 uppercase tracking-widest">Long table, always set</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="max-w-6xl mx-auto px-6 py-28">
+        <p class="reveal text-center font-display italic text-gold tracking-widest text-sm mb-3">A Closer Look</p>
+        <h2 class="reveal font-display text-4xl md:text-5xl text-bottle dark:text-gold text-center mb-14">From our
+            kitchen</h2>
+        <div class="reveal grid grid-cols-2 md:grid-cols-3 gap-4">
+            <button class="lightbox-trigger group relative aspect-square overflow-hidden rounded-2xl"
+                data-full="https://images.unsplash.com/photo-1466637574441-749b8f19452f?q=80&w=1200&auto=format&fit=crop">
+                <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?q=80&w=700&auto=format&fit=crop"
+                    alt="Kitchen"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div
+                    class="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-500 flex items-center justify-center">
+                    <i
+                        class="ti ti-zoom-in text-3xl text-ivory opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </div>
+            </button>
+            <button class="lightbox-trigger group relative aspect-square overflow-hidden rounded-2xl"
+                data-full="https://images.unsplash.com/photo-1600335895229-6e75511892c8?q=80&w=1200&auto=format&fit=crop">
+                <img src="https://images.unsplash.com/photo-1600335895229-6e75511892c8?q=80&w=700&auto=format&fit=crop"
+                    alt="Fresh herbs"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div
+                    class="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-500 flex items-center justify-center">
+                    <i
+                        class="ti ti-zoom-in text-3xl text-ivory opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </div>
+            </button>
+            <button class="lightbox-trigger group relative aspect-square overflow-hidden rounded-2xl"
+                data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop"
+                    alt="The table"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div
+                    class="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-500 flex items-center justify-center">
+                    <i
+                        class="ti ti-zoom-in text-3xl text-ivory opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </div>
+            </button>
+            <button class="lightbox-trigger group relative aspect-square overflow-hidden rounded-2xl"
+                data-full="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop">
+                <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=700&auto=format&fit=crop"
+                    alt="Courtyard"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div
+                    class="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-500 flex items-center justify-center">
+                    <i
+                        class="ti ti-zoom-in text-3xl text-ivory opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </div>
+            </button>
+            <button class="lightbox-trigger group relative aspect-square overflow-hidden rounded-2xl"
+                data-full="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=1200&auto=format&fit=crop">
+                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=700&auto=format&fit=crop"
+                    alt="Spices"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div
+                    class="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-500 flex items-center justify-center">
+                    <i
+                        class="ti ti-zoom-in text-3xl text-ivory opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </div>
+            </button>
+            <button class="lightbox-trigger group relative aspect-square overflow-hidden rounded-2xl"
+                data-full="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRVsCYNmEDDFAFgnLHcXNycH2kUf8HelTlVQ9BzayE_2QHp4gfbARFR2Bp&s=10">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRVsCYNmEDDFAFgnLHcXNycH2kUf8HelTlVQ9BzayE_2QHp4gfbARFR2Bp&s=10"
+                    alt="food"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div
+                    class="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-500 flex items-center justify-center">
+                    <i
+                        class="ti ti-zoom-in text-3xl text-ivory opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </div>
+            </button>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox-overlay px-6">
+        <button id="lightboxClose"
+            class="absolute top-6 right-6 text-ivory text-3xl hover:text-gold transition-colors"><i
+                class="ti ti-x"></i></button>
+        <img id="lightboxImg" src="" alt="" class="max-h-[85vh] max-w-full rounded-lg shadow-2xl">
+    </div>
+
+    <section class="bg-ivory/60 dark:bg-charcoal/60 py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <p class="reveal text-center font-display italic text-gold tracking-widest text-sm mb-3">Kind Words</p>
+            <h2 class="reveal font-display text-4xl md:text-5xl text-bottle dark:text-gold text-center mb-14">What our
+                guests say</h2>
+            <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div
+                    class="border border-gold/40 rounded-2xl p-8 flex flex-col gap-4 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-500 bg-white/40 dark:bg-white/5">
+                    <span class="font-display text-5xl text-gold leading-none">&ldquo;</span>
+                    <p class="text-sm text-charcoal/80 dark:text-ivory/80 leading-relaxed">The maqluba tastes exactly
+                        like my grandmother's — I haven't found that anywhere else in the city.</p>
+                    <div class="flex items-center justify-between mt-auto pt-2"><span class="font-semibold text-sm">Rana
+                            K.</span><span class="text-gold text-sm">★★★★★</span></div>
+                </div>
+                <div
+                    class="border border-gold/40 rounded-2xl p-8 flex flex-col gap-4 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-500 bg-white/40 dark:bg-white/5">
+                    <span class="font-display text-5xl text-gold leading-none">&ldquo;</span>
+                    <p class="text-sm text-charcoal/80 dark:text-ivory/80 leading-relaxed">Quiet courtyard, warm
+                        service, and the mint lemonade alone is worth the visit.</p>
+                    <div class="flex items-center justify-between mt-auto pt-2"><span class="font-semibold text-sm">Omar
+                            S.</span><span class="text-gold text-sm">★★★★★</span></div>
+                </div>
+                <div
+                    class="border border-gold/40 rounded-2xl p-8 flex flex-col gap-4 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-500 bg-white/40 dark:bg-white/5">
+                    <span class="font-display text-5xl text-gold leading-none">&ldquo;</span>
+                    <p class="text-sm text-charcoal/80 dark:text-ivory/80 leading-relaxed">We booked for six on short
+                        notice and they still made it feel like a special occasion.</p>
+                    <div class="flex items-center justify-between mt-auto pt-2"><span class="font-semibold text-sm">Lina
+                            &amp; Fadi</span><span class="text-gold text-sm">★★★★★</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative bg-charcoal text-ivory overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 py-28 flex flex-col md:flex-row-reverse items-center gap-14">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIziAUWTRajVYMlaAsHjMiG9KXGxAyvsRCqLqjpi7drA&s=10" alt="Musakhan"
+                class="reveal w-full md:w-1/2 rounded-2xl shadow-2xl">
+            <div class="reveal flex flex-col gap-5 md:w-1/2">
+                <p class="font-display italic text-gold tracking-widest text-sm">Signature Dish</p>
+                <h2 class="font-display text-4xl text-gold">Musakhan</h2>
+                <p class="text-ivory/80 leading-relaxed">Our most-loved plate: taboon bread soaked in olive oil, layered
+                    with slow-roasted chicken, sumac, and caramelized onions. A dish that has been on Palestinian tables
+                    for generations, made here the same patient way.</p>
+                <a href="#reserve"
+                    class="mt-2 w-fit border border-gold text-gold px-8 py-3 rounded-full hover:bg-gold hover:text-charcoal transition-colors">Reserve
+                    to try it</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="relative bg-bottle text-ivory overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6 py-28 flex flex-col md:flex-row items-center gap-14">
+            <div class="reveal w-full md:w-1/2 relative">
+                <img src="https://cdn.prod.website-files.com/69a0531a7c7836fc5451fd8a/6a2ad0c5df1b38fc3e101ebd_6a1950163dd9ce6d262d3eef_69bad064daaaace4c6c0108b_ODYSSEY%2520RESTAURANT_11zon.png"
+                    alt="Restaurant interior" class="w-full rounded-2xl shadow-2xl">
+                <div
+                    class="absolute -bottom-6 -right-6 bg-gold text-charcoal font-display italic text-lg px-6 py-4 rounded-xl shadow-xl hidden sm:block">
+                    est. by family, for family</div>
+            </div>
+            <div class="reveal flex flex-col gap-5 md:w-1/2">
+                <p class="font-display italic text-gold tracking-widest text-sm">Our Story</p>
+                <h2 class="font-display text-4xl text-gold">Fifteen years of one long table</h2>
+                <p class="text-ivory/80 leading-relaxed">Basil &amp; Vine began as a small family kitchen, built around
+                    recipes passed down through generations. Every dish on our table still starts the same way it always
+                    has: fresh herbs, slow cooking, and a lot of patience.</p>
+                <p class="text-ivory/80 leading-relaxed">Today we bring that same table to you, wrapped in the quiet
+                    warmth of an old stone courtyard and a vine that never stopped growing.</p>
+                <a href="#reserve"
+                    class="mt-2 w-fit border border-gold text-gold px-8 py-3 rounded-full hover:bg-gold hover:text-charcoal transition-colors">Come
+                    sit with us</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="max-w-3xl mx-auto px-6 py-28">
+        <p class="reveal text-center font-display italic text-gold tracking-widest text-sm mb-3">Good To Know</p>
+        <h2 class="reveal font-display text-4xl md:text-5xl text-bottle dark:text-gold text-center mb-14">Frequently
+            asked questions</h2>
+        <div class="reveal flex flex-col gap-4">
+            <details class="border border-gold/30 rounded-xl p-5 group">
+                <summary class="cursor-pointer font-semibold list-none flex justify-between items-center">Is everything
+                    on the menu halal?<i class="ti ti-plus group-open:hidden"></i><i
+                        class="ti ti-minus hidden group-open:inline"></i></summary>
+                <p class="text-sm text-charcoal/70 dark:text-ivory/70 mt-3">Yes. Every dish and drink we serve is fully
+                    halal, with no exceptions.</p>
+            </details>
+            <details class="border border-gold/30 rounded-xl p-5 group">
+                <summary class="cursor-pointer font-semibold list-none flex justify-between items-center">Do you need a
+                    reservation?<i class="ti ti-plus group-open:hidden"></i><i
+                        class="ti ti-minus hidden group-open:inline"></i></summary>
+                <p class="text-sm text-charcoal/70 dark:text-ivory/70 mt-3">Walk-ins are welcome, but we recommend
+                    reserving ahead for weekends and groups of six or more.</p>
+            </details>
+            <details class="border border-gold/30 rounded-xl p-5 group">
+                <summary class="cursor-pointer font-semibold list-none flex justify-between items-center">Do you offer
+                    delivery?<i class="ti ti-plus group-open:hidden"></i><i
+                        class="ti ti-minus hidden group-open:inline"></i></summary>
+                <p class="text-sm text-charcoal/70 dark:text-ivory/70 mt-3">Yes, within Nablus. Message us on WhatsApp
+                    to place a delivery order.</p>
+            </details>
+            <details class="border border-gold/30 rounded-xl p-5 group">
+                <summary class="cursor-pointer font-semibold list-none flex justify-between items-center">Can you host
+                    private events?<i class="ti ti-plus group-open:hidden"></i><i
+                        class="ti ti-minus hidden group-open:inline"></i></summary>
+                <p class="text-sm text-charcoal/70 dark:text-ivory/70 mt-3">Yes, our courtyard is available for family
+                    gatherings and small celebrations. Contact us for details.</p>
+            </details>
+        </div>
+    </section>
+
+    <section id="reserve" class="max-w-2xl mx-auto px-6 py-28">
+        <p class="reveal text-center font-display italic text-gold tracking-widest text-sm mb-3">Join Us</p>
+        <h2 class="reveal font-display text-4xl md:text-5xl text-bottle dark:text-gold text-center mb-12">Reserve a
+            table</h2>
+        <form
+            class="reveal flex flex-col gap-6 border border-gold/30 rounded-2xl p-8 md:p-10 bg-white/40 dark:bg-white/5">
+            <div class="flex flex-col gap-2">
+                <label for="name" class="text-sm font-semibold">Name</label>
+                <input type="text" id="name" placeholder="Your full name"
+                    class="border border-gold/40 rounded-lg px-4 py-3 bg-transparent focus:outline-none focus:ring-2 focus:ring-gold">
+            </div>
+            <div class="flex flex-col md:flex-row gap-6">
+                <div class="flex flex-col gap-2 flex-1">
+                    <label for="date" class="text-sm font-semibold">Date</label>
+                    <input type="date" id="date"
+                        class="border border-gold/40 rounded-lg px-4 py-3 bg-transparent focus:outline-none focus:ring-2 focus:ring-gold">
+                </div>
+                <div class="flex flex-col gap-2 flex-1">
+                    <label for="time" class="text-sm font-semibold">Time</label>
+                    <input type="time" id="time"
+                        class="border border-gold/40 rounded-lg px-4 py-3 bg-transparent focus:outline-none focus:ring-2 focus:ring-gold">
+                </div>
+            </div>
+            <div class="flex flex-col gap-2">
+                <label for="guests" class="text-sm font-semibold">Number of guests</label>
+                <input type="number" id="guests" min="1" max="20" placeholder="2"
+                    class="border border-gold/40 rounded-lg px-4 py-3 bg-transparent focus:outline-none focus:ring-2 focus:ring-gold">
+            </div>
+            <button type="submit"
+                class="bg-gold text-charcoal font-semibold px-8 py-3.5 rounded-full hover:bg-bottle hover:text-ivory transition-colors">Confirm
+                reservation</button>
+        </form>
+    </section>
+
+    <footer class="bg-charcoal text-ivory border-t border-gold/20">
+        <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div>
+                <img src="./assets/images/logo.png" alt="Basil & Vine" class="h-14 w-14 mb-4">
+                <h3 class="font-display text-xl text-gold mb-3">Location</h3>
+                <p class="text-ivory/70 mb-4">Rafidia Street, Nablus, Palestine</p>
+                <div class="rounded-xl overflow-hidden border border-gold/30">
+                    <iframe
+                        src="https://maps.google.com/maps?q=Rafidia%20Street%2C%20Nablus%2C%20Palestine&output=embed"
+                        width="100%" height="180" style="border:0;" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Basil & Vine location on the map"></iframe>
+                </div>
+            </div>
+            <div>
+                <h3 class="font-display text-xl text-gold mb-3">Opening hours</h3>
+                <p class="text-ivory/70">Sat – Thu: 12:00 – 23:00</p>
+                <p class="text-ivory/70">Friday: 15:00 – 23:00</p>
+            </div>
+            <div>
+                <h3 class="font-display text-xl text-gold mb-3">Follow us</h3>
+                <div class="flex gap-4 text-xl">
+                    <a href="#" class="hover:text-gold transition-colors"><i class="ti ti-brand-instagram"></i></a>
+                    <a href="#" class="hover:text-gold transition-colors"><i class="ti ti-brand-facebook"></i></a>
+                    <a href="https://wa.me/970590000000" class="hover:text-gold transition-colors"><i
+                            class="ti ti-brand-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="text-center text-xs text-ivory/40 pb-8">&copy; 2026 Basil &amp; Vine. Nablus, Palestine.</p>
+    </footer>
+
+    <a href="https://wa.me/970590000000" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"
+        class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center text-2xl shadow-xl hover:scale-105 transition-transform">
+        <i class="ti ti-brand-whatsapp"></i>
+    </a>
+
+    <script>
+        var menuToggleBtn = document.getElementById("menuToggleBtn");
+        var mobileMenu = document.getElementById("mobileMenu");
+        menuToggleBtn.addEventListener("click", function () {
+            mobileMenu.classList.toggle("hidden");
+            mobileMenu.classList.toggle("flex");
+        });
+
+        var darkButtons = document.querySelectorAll("#dark-toggle, #darkToggleMobile");
+        darkButtons.forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                document.documentElement.classList.toggle("dark");
+            });
+        });
+
+        var header = document.getElementById("siteHeader");
+        var navInner = document.getElementById("navInner");
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 40) {
+                header.classList.add("shadow-md");
+                navInner.classList.remove("py-4");
+                navInner.classList.add("py-2");
+            } else {
+                header.classList.remove("shadow-md");
+                navInner.classList.add("py-4");
+                navInner.classList.remove("py-2");
+            }
+        });
+
+        var filterButtons = document.querySelectorAll(".filter-btn");
+        var menuCards = document.querySelectorAll(".menu-card");
+        filterButtons.forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                filterButtons.forEach(function (b) {
+                    b.classList.remove("active-filter", "bg-gold", "text-charcoal", "border-gold");
+                    b.classList.add("border-gold/40");
+                });
+                btn.classList.add("active-filter", "bg-gold", "text-charcoal", "border-gold");
+                btn.classList.remove("border-gold/40");
+                var filter = btn.getAttribute("data-filter");
+                menuCards.forEach(function (card) {
+                    if (filter === "all" || card.getAttribute("data-category") === filter) {
+                        card.classList.remove("hidden");
+                    } else {
+                        card.classList.add("hidden");
+                    }
+                });
+            });
+        });
+
+        var revealEls = document.querySelectorAll(".reveal");
+        var revealObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("reveal-visible");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        revealEls.forEach(function (el) { revealObserver.observe(el); });
+
+        var counters = document.querySelectorAll(".counter");
+        var countersStarted = false;
+        var statsObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting && !countersStarted) {
+                    countersStarted = true;
+                    counters.forEach(function (counter) {
+                        var target = parseInt(counter.getAttribute("data-target"), 10);
+                        var current = 0;
+                        var step = Math.max(1, Math.ceil(target / 40));
+                        var tick = setInterval(function () {
+                            current += step;
+                            if (current >= target) {
+                                current = target;
+                                clearInterval(tick);
+                            }
+                            counter.textContent = current;
+                        }, 30);
+                    });
+                }
+            });
+        }, { threshold: 0.4 });
+        var statsGrid = document.getElementById("statsGrid");
+        if (statsGrid) statsObserver.observe(statsGrid);
+
+        var vinePath = document.getElementById("vinePath");
+        if (vinePath) {
+            var vineLength = vinePath.getTotalLength();
+            vinePath.style.strokeDasharray = vineLength;
+            vinePath.style.strokeDashoffset = vineLength;
+            function updateVine() {
+                var docHeight = document.body.scrollHeight - window.innerHeight;
+                var scrollPercent = docHeight > 0 ? window.scrollY / docHeight : 0;
+                scrollPercent = Math.min(Math.max(scrollPercent, 0), 1);
+                vinePath.style.strokeDashoffset = vineLength - (vineLength * scrollPercent);
+            }
+            window.addEventListener("scroll", updateVine);
+            window.addEventListener("resize", updateVine);
+            updateVine();
+        }
+
+        var lightbox = document.getElementById("lightbox");
+        var lightboxImg = document.getElementById("lightboxImg");
+        var lightboxClose = document.getElementById("lightboxClose");
+        document.querySelectorAll(".lightbox-trigger").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                lightboxImg.src = btn.getAttribute("data-full");
+                lightbox.classList.add("open");
+            });
+        });
+        function closeLightbox() { lightbox.classList.remove("open"); }
+        lightboxClose.addEventListener("click", closeLightbox);
+        lightbox.addEventListener("click", function (e) {
+            if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") closeLightbox();
+        });
+    </script>
+</body>
+
+</html>
